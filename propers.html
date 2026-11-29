@@ -15,6 +15,9 @@
   <title>Mass Propers</title>
   <link rel="gabc-index" href="gabc-files.html" type="text/html" />
   <link rel="icon" href="icon/clear-main.png" type="image/png" />
+  <link rel="manifest" href="app.webmanifest" />
+  <link rel="apple-touch-icon" href="icon/icon192.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
   <link rel="stylesheet" type="text/css" href="css/smoothness/jquery-ui-1.10.3.custom.min.css" />
   <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css" />
   <link rel="stylesheet" type="text/css" href="style.css" />
@@ -41,6 +44,9 @@
   <script src="offertory-verses-data.js"></script>
   <script src="propers.js"></script>
   <script src="exsurge.min.js"></script>
+  <script src="js/la-pl-dict.js"></script>
+  <script src="js/la-pl.js"></script>
+  <script src="js/pwa.js"></script>
   <script src="js/chant-pdf.js"></script>
   <!-- <script type="text/javascript">window.require = s => s.replace(/^url\?[^!]*\!/,'');</script>
   <script type="module">
@@ -293,12 +299,12 @@
     </div>
   </div>
   <div id='divLectio' class='lectio' style='display:none'>
-    <div><span class='lectio-reference'></span><select class="selectShowLectionem"> <option value="">(Hidden)</option> <option value="latin">Latin</option> <option value="english">English</option> <option value="latin,english">English and Latin</option> <option value="french">French</option> <option value="latin,french">French and Latin</option> <option value="portuguese">Portuguese</option> <option value="latin,portuguese">Portuguese and Latin</option> </select></div>
+    <div><span class='lectio-reference'></span><select class="selectShowLectionem"> <option value="">(Hidden)</option> <option value="latin">Latin</option> <option value="english">English</option> <option value="latin,english">English and Latin</option> <option value="french">French</option> <option value="latin,french">French and Latin</option> <option value="portuguese">Portuguese</option> <option value="latin,portuguese">Portuguese and Latin</option> <option value="polish">Polish</option> <option value="latin,polish">Polish and Latin</option> </select></div>
     <div class='lectio-text'>
       <div class='lectio-latin'></div>
       <div class='lectio-english'></div>
       <div class='lectio-french'></div>
-      <div class='lectio-portuguese'></div>
+      <div class='lectio-portuguese'></div><div class='lectio-polish'></div>
     </div>
   </div>
   <div id='divGraduale' part='graduale' class='multiple-graduales-0' style='display:none;'>
@@ -336,12 +342,12 @@
     </div>
   </div>
   <div id='divLectioAnteTractu' class='lectio lectio-before-tract' style='display:none'>
-    <div><span class='lectio-reference'></span><select class="selectShowLectionem"> <option value="">(Hidden)</option> <option value="latin">Latin</option> <option value="english">English</option> <option value="latin,english">English and Latin</option> <option value="french">French</option> <option value="latin,french">French and Latin</option> <option value="portuguese">Portuguese</option> <option value="latin,portuguese">Portuguese and Latin</option> </select></div>
+    <div><span class='lectio-reference'></span><select class="selectShowLectionem"> <option value="">(Hidden)</option> <option value="latin">Latin</option> <option value="english">English</option> <option value="latin,english">English and Latin</option> <option value="french">French</option> <option value="latin,french">French and Latin</option> <option value="portuguese">Portuguese</option> <option value="latin,portuguese">Portuguese and Latin</option> <option value="polish">Polish</option> <option value="latin,polish">Polish and Latin</option> </select></div>
     <div class='lectio-text'>
       <div class='lectio-latin'></div>
       <div class='lectio-english'></div>
       <div class='lectio-french'></div>
-      <div class='lectio-portuguese'></div>
+      <div class='lectio-portuguese'></div><div class='lectio-polish'></div>
     </div>
   </div>
   <div id='divTractus' part='tractus' style='display:none;'>
@@ -425,12 +431,12 @@
     </div>
   </div>
   <div id='divEvangelium' class='lectio' style='display:none'>
-    <div><span class='lectio-reference'></span><select class="selectShowLectionem"> <option value="">(Hidden)</option> <option value="latin">Latin</option> <option value="english">English</option> <option value="latin,english">English and Latin</option> <option value="french">French</option> <option value="latin,french">French and Latin</option> <option value="portuguese">Portuguese</option> <option value="latin,portuguese">Portuguese and Latin</option> </select></div>
+    <div><span class='lectio-reference'></span><select class="selectShowLectionem"> <option value="">(Hidden)</option> <option value="latin">Latin</option> <option value="english">English</option> <option value="latin,english">English and Latin</option> <option value="french">French</option> <option value="latin,french">French and Latin</option> <option value="portuguese">Portuguese</option> <option value="latin,portuguese">Portuguese and Latin</option> <option value="polish">Polish</option> <option value="latin,polish">Polish and Latin</option> </select></div>
     <div class='lectio-text'>
       <div class='lectio-latin'></div>
       <div class='lectio-english'></div>
       <div class='lectio-french'></div>
-      <div class='lectio-portuguese'></div>
+      <div class='lectio-portuguese'></div><div class='lectio-polish'></div>
     </div>
   </div>
   <div id='divCredo' part='credo' class='ordinary'>
